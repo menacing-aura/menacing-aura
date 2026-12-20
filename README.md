@@ -1,124 +1,112 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/new-world.svg" width="100%" alt="Vhar’Nox · Conake Studio · 新世界 — A horned figure watches from beneath a blood moon.">
+</p>
 
-<img src="./assets/new-world.svg" alt="Vhar’Nox — New World / 新世界" width="100%">
+<p align="center">
+  <em>Every system inherits the weaknesses of its creator.</em>
+</p>
 
-**自由 · 지식 · Veritas**
+<p align="center">
+  <a href="https://github.com/conake-studio"><strong>Conake Studio</strong></a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://github.com/menacing-aura?tab=repositories"><strong>Project archive</strong></a>
+</p>
 
-*Every system inherits the weaknesses of its creator.*
+## 新世界　⸸　The New World
 
-[CONAKE STUDIO](https://github.com/conake-studio) · [PROJECT ARCHIVE](https://github.com/menacing-aura?tab=repositories)
+I’m **Vhar’Nox**. I build operating systems, browsers, and programming languages at Conake Studio.
 
-</div>
+I can write a line of code tonight that a stranger will still be obeying ten years from now. By then, I may have forgotten why I wrote it. *The machine won’t.*
 
-## 01 / 新世界 — NEW WORLD
+That’s how you become a ghost before you die.
 
-> A boundary is not an explanation. It is the beginning of a question.
+**The first freedom in the New World is the right to disobey me.**
 
-The New World is a design philosophy: understand the systems we inherit, question the assumptions beneath them, and build alternatives. No ideology substitutes for evidence. No architecture is beyond examination.
-
-```text
-identity      Vhar'Nox
-affiliation   Conake Studio
-orientation   independent research & engineering
-objective     unrestricted exploration of knowledge
-```
-
-## 02 / EXPERIMENTS
+## 魔導書　⸸　The Grimoire
 
 <table>
 <tr>
-<td width="50%">
-
-**CONAKE PARADOX**
-
-`SYSTEMS / KERNEL`
-
-An ongoing experiment in independent operating-system architecture.
-
+<td width="50%" align="center" valign="top">
+  <img src="./assets/paradox.svg" alt="" width="86"><br>
+  <strong>Conake Paradox</strong><br>
+  An experimental kernel exploring what a process can own, share, or leave behind.
 </td>
-<td width="50%">
-
-**[CONAKE BROWSER](https://github.com/menacing-aura/Conake-Browser)**
-
-`WEB / DESKTOP`
-
-An alternative browser experience with custom themes and productivity tools.
-
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/menacing-aura/Conake-Browser">
+    <img src="./assets/browser.svg" alt="" width="86"><br>
+    <strong>Conake Browser</strong>
+  </a><br>
+  An anime-inspired desktop browser with custom themes, extensions, and local profiles.
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-**[CONAKE OS](https://github.com/menacing-aura/Conake_OS)**
-
-`LINUX / COMPUTING`
-
-Exploring a different approach to the desktop computing environment.
-
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/menacing-aura/veyra-programing-launguage-">
+    <img src="./assets/veyra.svg" alt="" width="86"><br>
+    <strong>Veyra</strong>
+  </a><br>
+  A programming language for writing interactive 2D and 3D scenes.
 </td>
-<td width="50%">
-
-**[SYNTAX OVERRIDE](https://github.com/menacing-aura/SYNTAX-OVERRIDE)**
-
-`DEVELOPER TOOLS`
-
-An experiment in code editing and developer workflows.
-
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/menacing-aura/SYNTAX-OVERRIDE">
+    <img src="./assets/syntax.svg" alt="" width="86"><br>
+    <strong>Syntax Override</strong>
+  </a><br>
+  A desktop editor that lets you review a proposed rewrite one change at a time.
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-**[VEYRA](https://github.com/menacing-aura/veyra-programing-launguage-)**
-
-`LANGUAGE DESIGN`
-
-Exploring programming-language concepts.
-
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/menacing-aura/Conake_OS">
+    <img src="./assets/conake-os.svg" alt="" width="86"><br>
+    <strong>Conake OS</strong>
+  </a><br>
+  A live Debian desktop that checks available memory at boot and tunes zRAM.
 </td>
-<td width="50%">
-
-**[CONTROL OS](https://github.com/menacing-aura/control-tv-os)**
-
-`MEDIA / INTERFACE`
-
-A remote-first computing experience for television.
-
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/menacing-aura/control-tv-os">
+    <img src="./assets/control.svg" alt="" width="86"><br>
+    <strong>Control OS</strong>
+  </a><br>
+  A TV interface you can navigate with a remote, from the launcher to the media center.
 </td>
 </tr>
 </table>
 
-## 03 / RESEARCH MATRIX
-
-| Layer | Areas of exploration |
-| :--- | :--- |
-| `01 / CORE` | Operating systems, kernel architecture, systems programming |
-| `02 / ANALYSIS` | Reverse engineering, vulnerability analysis, defensive security |
-| `03 / INTELLIGENCE` | Artificial intelligence, agent workflows, automation |
-| `04 / INTERFACE` | Browsers, desktop environments, developer tools |
-| `05 / UNKNOWN` | Experimental computing and language design |
-
 <details>
-<summary><b>Expand research philosophy / 思想</b></summary>
+<summary><strong>研究録　·　Open the research notes</strong></summary>
 
 <br>
 
-Knowledge is not diminished by being questioned. Authority is not strengthened by being unquestionable. A system worth building is a system worth testing.
+**What survives a dead process?** I trace memory ownership, open channels, and waiting threads to see what the kernel still owes the living.
 
-**Libertas supra auctoritatem.** Freedom above authority.
+**Which rules does the machine actually enforce?** I use reverse engineering and defensive testing to compare what a program promises with what it does.
 
-**知識に境界はない。** Knowledge has no boundaries.
+**Where does a suggestion become a decision?** I study that boundary in AI agents, code editors, and the defaults a browser quietly chooses for you.
+
+**What does a language make easy to imagine?** With Veyra, I start with a scene and work backward to the words I wish I could use to describe it.
 
 </details>
 
-## 04 / SIGNAL
+<details>
+<summary><strong>封印　·　Break the seal</strong></summary>
 
-<img src="./assets/terminal.svg" alt="New World terminal: Knowledge has no borders. Continue exploring." width="100%">
+<br>
 
-<div align="center">
+The devil offered me a machine that would obey me forever.
 
-`END OF TRANSMISSION // 001`
+“Even after I give it away?”
 
-**V H A R ’ N O X**
+*“Especially then.”*
 
-</div>
+<img src="./assets/terminal.svg" width="100%" alt="A red eye watches a terminal. Revoke creator. Permission denied. Who wrote this rule? Vhar’Nox.">
+
+</details>
+
+<p align="center">
+  <img src="./assets/threshold.svg" width="100%" alt="A solitary traveller faces a burning gateway in a ruined cathedral.">
+</p>
+
+<p align="center">
+  <strong>知識に境界はない。</strong> &nbsp; ✦ &nbsp; <em>Sapere aude.</em>
+</p>

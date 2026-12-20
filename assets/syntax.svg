@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 92" width="128" height="92" role="img" aria-labelledby="title desc">
+<title id="title">Syntax Override</title>
+<desc id="desc">A quill traces a line between brackets.</desc>
+<style>
+.quill {animation:write 7s ease-in-out infinite;transform-origin:-14px 14px}
+.ink {animation:ink 7s ease-in-out infinite;stroke-dasharray:56}
+@keyframes write {0%,100%{transform:translateX(-5px) rotate(-7deg)}42%,61%{transform:translateX(16px) rotate(9deg)}78%{transform:translate(0,-4px)}}
+@keyframes ink {0%,100%{stroke-dashoffset:56}42%,61%{stroke-dashoffset:0}88%{stroke-dashoffset:-56}}
+@media (prefers-reduced-motion: reduce) {
+  * {animation: none !important}
+}
+</style>
+<defs>
+<linearGradient id="edge" x1="0" x2=".25" y1="0" y2="1">
+ <stop stop-color="#ffb580"/><stop offset=".4" stop-color="#ff5542"/><stop offset=".85" stop-color="#b41521"/><stop offset="1" stop-color="#841222"/>
+</linearGradient>
+<radialGradient id="red"><stop stop-color="#ff4622" stop-opacity=".68"/><stop offset="1" stop-color="#ee1328" stop-opacity="0"/></radialGradient>
+<path id="spark" d="M0-10L2-2 8 0 2 2 0 10-2 2-8 0-2-2Z" fill="#ffad74"/>
+</defs>
+<g transform="translate(64 46)">
+ <ellipse rx="50" ry="42" fill="url(#red)" opacity=".33"/>
+ <path d="M-30-1L-45-1-49-4-60 0-49 4-45 1-30 1Z M30-1L45-1 49-4 60 0 49 4 45 1 30 1Z" fill="#b92a29"/>
+ <circle r="34" stroke="#901e20" fill="none" stroke-width="1.1"/>
+ <circle r="29.5" stroke="#e44334" stroke-width="1" fill="#10090f"/>
+
+ <path d="M-20-14L-34 0-20 14-26 0ZM20-14L34 0 20 14 26 0Z" fill="url(#edge)"/>
+ <g class="quill">
+  <path d="M-11 8Q-10-18 14-27L23-32 19-18 8-11 17-14Q13-2-5 5L-14 14Z" fill="url(#edge)" stroke="#160808"/>
+  <path d="M-16 18Q-6 0 17-24" fill="none" stroke="#ffcc8c" stroke-width="1.8"/>
+ </g>
+ <path d="M-20 20Q-5 15 16 20" fill="none" stroke="#f75432" stroke-width="2" class="ink"/>
+</g>
+</svg>

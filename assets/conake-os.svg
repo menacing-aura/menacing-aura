@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 92" width="128" height="92" role="img" aria-labelledby="title desc">
+<title id="title">Conake OS</title>
+<desc id="desc">A red moon rises behind the spires of a citadel.</desc>
+<style>
+.moon {animation:dawn 10s ease-in-out infinite}
+@keyframes dawn {0%,100%{transform:translateY(6px);opacity:.48}50%{transform:translateY(-4px);opacity:1}}
+@media (prefers-reduced-motion: reduce) {
+  * {animation: none !important}
+}
+</style>
+<defs>
+<linearGradient id="edge" x1="0" x2=".25" y1="0" y2="1">
+ <stop stop-color="#ffb580"/><stop offset=".4" stop-color="#ff5542"/><stop offset=".85" stop-color="#b41521"/><stop offset="1" stop-color="#841222"/>
+</linearGradient>
+<radialGradient id="red"><stop stop-color="#ff4622" stop-opacity=".68"/><stop offset="1" stop-color="#ee1328" stop-opacity="0"/></radialGradient>
+<path id="spark" d="M0-10L2-2 8 0 2 2 0 10-2 2-8 0-2-2Z" fill="#ffad74"/>
+</defs>
+<g transform="translate(64 46)">
+ <ellipse rx="50" ry="42" fill="url(#red)" opacity=".33"/>
+ <path d="M-30-1L-45-1-49-4-60 0-49 4-45 1-30 1Z M30-1L45-1 49-4 60 0 49 4 45 1 30 1Z" fill="#b92a29"/>
+ <circle r="34" stroke="#901e20" fill="none" stroke-width="1.1"/>
+ <circle r="29.5" stroke="#e44334" stroke-width="1" fill="#10090f"/>
+
+ <circle class="moon" r="19.5" cy="-6" fill="url(#edge)"/>
+ <path d="M-28 16L-20 11-16-19-13 5-7 1 0-38 7 1 13 5 16-19 20 11 28 16 0 30Z" fill="#13080c" stroke="#f43f31" stroke-width="1.4"/>
+ <path d="M-16-1L-14 12-16 17-18 12Z M16-1L18 12 16 17 14 12Z M-6 24V10L0-12 6 10V24L0 28Z" fill="url(#edge)"/>
+ <path d="M0 6L2 13V25L0 26-2 25V13Z" fill="#ffcb8c"/>
+</g>
+</svg>
